@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.rikkeipay.AsyncAuditAndSecurityTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-08-19T05:28:20" hostname="MSI" time="1.783">
+  <properties/>
+  <testcase name="testAsyncAuditAndSecurityContextPropagation()" classname="com.rikkeipay.AsyncAuditAndSecurityTest" time="1.783"/>
+  <system-out><![CDATA[
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.0)
+
+2026-08-19T12:28:15.798+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.rikkeipay.AsyncAuditAndSecurityTest    : Starting AsyncAuditAndSecurityTest using Java 21.0.10 with PID 21716 (started by Admin in C:\IT213\ss6)
+2026-08-19T12:28:15.801+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.rikkeipay.AsyncAuditAndSecurityTest    : No active profile set, falling back to 1 default profile: "default"
+2026-08-19T12:28:18.749+07:00  INFO 21716 --- [rikkeipay] [    Test worker] com.rikkeipay.config.AiConfig            : Rikkeipay: Configuring ChatClient bean
+2026-08-19T12:28:18.963+07:00  INFO 21716 --- [rikkeipay] [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-08-19T12:28:20.356+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.rikkeipay.AsyncAuditAndSecurityTest    : Started AsyncAuditAndSecurityTest in 4.949 seconds (process running for 6.288)
+2026-08-19T12:28:21.109+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.r.service.BankTransactionService       : Executing transfer on thread=Test worker: TransferRequest[senderAccountId=ACC-123, receiverAccountNumber=987654321, bankCode=VCB, amount=100000, description=chuyển khoản test async]
+2026-08-19T12:28:21.116+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.r.service.BankTransactionService       : Core Banking: Transferred 100000 to account 987654321 (VCB) from ACC-123. New balance: 9900000.00 VND
+2026-08-19T12:28:21.123+07:00  INFO 21716 --- [rikkeipay] [kkeipay-audit-1] com.rikkeipay.service.AuditLogService    : Audit log starting for transactionId=TX-FFF30925 on thread=rikkeipay-audit-1
+2026-08-19T12:28:22.127+07:00  INFO 21716 --- [rikkeipay] [kkeipay-audit-1] com.rikkeipay.service.AuditLogService    : Audit log: transactionId=TX-FFF30925, user=demo-user, receiver=987654321, amount=100000, timestamp=2026-08-19T12:28:22.127608200, thread=rikkeipay-audit-1
+2026-08-19T12:28:22.127+07:00  INFO 21716 --- [rikkeipay] [kkeipay-audit-1] com.rikkeipay.service.AuditLogService    : Audit log successfully written for transactionId=TX-FFF30925
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build what is described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Admin\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.15.10\e8eb255b2c378b9a6c7341e7b0e12f0a5636377\byte-buddy-agent-1.15.10.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.rikkeipay.BankTransferToolTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-08-19T05:28:22" hostname="MSI" time="0.446">
+  <properties/>
+  <testcase name="testTransferSuccess()" classname="com.rikkeipay.BankTransferToolTest" time="0.416"/>
+  <testcase name="testTransferInsufficientBalance()" classname="com.rikkeipay.BankTransferToolTest" time="0.02"/>
+  <system-out><![CDATA[2026-08-19T12:28:22.320+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.r.service.BankTransactionService       : Executing transfer on thread=Test worker: TransferRequest[senderAccountId=ACC-123, receiverAccountNumber=987654321, bankCode=VCB, amount=500000, description=trả tiền ăn]
+2026-08-19T12:28:22.322+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.r.service.BankTransactionService       : Core Banking: Transferred 500000 to account 987654321 (VCB) from ACC-123. New balance: 9500000.00 VND
+2026-08-19T12:28:22.598+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.r.service.BankTransactionService       : Executing transfer on thread=Test worker: TransferRequest[senderAccountId=ACC-123, receiverAccountNumber=987654321, bankCode=VCB, amount=20000000, description=mua laptop]
+2026-08-19T12:28:22.599+07:00  WARN 21716 --- [rikkeipay] [    Test worker] c.r.service.BankTransactionService       : Giao dịch thất bại: Số dư tài khoản ACC-123 không đủ (10000000.00 VND) để chuyển 20000000 VND
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

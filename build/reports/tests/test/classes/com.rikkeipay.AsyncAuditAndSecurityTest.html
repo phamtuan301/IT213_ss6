@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - AsyncAuditAndSecurityTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>AsyncAuditAndSecurityTest</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.rikkeipay.html">com.rikkeipay</a> &gt; AsyncAuditAndSecurityTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">1.783s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+<li>
+<a href="#tab2">Standard error</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">testAsyncAuditAndSecurityContextPropagation()</td>
+<td class="success">1.783s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.0)
+
+2026-08-19T12:28:15.798+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.rikkeipay.AsyncAuditAndSecurityTest    : Starting AsyncAuditAndSecurityTest using Java 21.0.10 with PID 21716 (started by Admin in C:\IT213\ss6)
+2026-08-19T12:28:15.801+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.rikkeipay.AsyncAuditAndSecurityTest    : No active profile set, falling back to 1 default profile: &quot;default&quot;
+2026-08-19T12:28:18.749+07:00  INFO 21716 --- [rikkeipay] [    Test worker] com.rikkeipay.config.AiConfig            : Rikkeipay: Configuring ChatClient bean
+2026-08-19T12:28:18.963+07:00  INFO 21716 --- [rikkeipay] [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-08-19T12:28:20.356+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.rikkeipay.AsyncAuditAndSecurityTest    : Started AsyncAuditAndSecurityTest in 4.949 seconds (process running for 6.288)
+2026-08-19T12:28:21.109+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.r.service.BankTransactionService       : Executing transfer on thread=Test worker: TransferRequest[senderAccountId=ACC-123, receiverAccountNumber=987654321, bankCode=VCB, amount=100000, description=chuyển khoản test async]
+2026-08-19T12:28:21.116+07:00  INFO 21716 --- [rikkeipay] [    Test worker] c.r.service.BankTransactionService       : Core Banking: Transferred 100000 to account 987654321 (VCB) from ACC-123. New balance: 9900000.00 VND
+2026-08-19T12:28:21.123+07:00  INFO 21716 --- [rikkeipay] [kkeipay-audit-1] com.rikkeipay.service.AuditLogService    : Audit log starting for transactionId=TX-FFF30925 on thread=rikkeipay-audit-1
+2026-08-19T12:28:22.127+07:00  INFO 21716 --- [rikkeipay] [kkeipay-audit-1] com.rikkeipay.service.AuditLogService    : Audit log: transactionId=TX-FFF30925, user=demo-user, receiver=987654321, amount=100000, timestamp=2026-08-19T12:28:22.127608200, thread=rikkeipay-audit-1
+2026-08-19T12:28:22.127+07:00  INFO 21716 --- [rikkeipay] [kkeipay-audit-1] com.rikkeipay.service.AuditLogService    : Audit log successfully written for transactionId=TX-FFF30925
+</pre>
+</span>
+</div>
+<div id="tab2" class="tab">
+<h2>Standard error</h2>
+<span class="code">
+<pre>Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build what is described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Admin\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.15.10\e8eb255b2c378b9a6c7341e7b0e12f0a5636377\byte-buddy-agent-1.15.10.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.8</a> at Aug 19, 2026, 12:28:26 PM</p>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.rikkeipay.SlotFillingTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-08-19T05:28:24" hostname="MSI" time="0.319">
+  <properties/>
+  <testcase name="testSlotFillingFlow()" classname="com.rikkeipay.SlotFillingTest" time="0.319"/>
+  <system-out><![CDATA[
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.0)
+
+2026-08-19T12:28:22.858+07:00  INFO 21716 --- [rikkeipay] [    Test worker] com.rikkeipay.SlotFillingTest            : Starting SlotFillingTest using Java 21.0.10 with PID 21716 (started by Admin in C:\IT213\ss6)
+2026-08-19T12:28:22.859+07:00  INFO 21716 --- [rikkeipay] [    Test worker] com.rikkeipay.SlotFillingTest            : No active profile set, falling back to 1 default profile: "default"
+2026-08-19T12:28:24.053+07:00  INFO 21716 --- [rikkeipay] [    Test worker] com.rikkeipay.config.AiConfig            : Rikkeipay: Configuring ChatClient bean
+2026-08-19T12:28:24.142+07:00  INFO 21716 --- [rikkeipay] [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-08-19T12:28:24.678+07:00  INFO 21716 --- [rikkeipay] [    Test worker] com.rikkeipay.SlotFillingTest            : Started SlotFillingTest in 1.976 seconds (process running for 10.611)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

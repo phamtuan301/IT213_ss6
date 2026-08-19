@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: rikkeipay
+  ai:
+    openai:
+      api-key: ${OPENROUTER_API_KEY:dummy-key}
+      base-url: https://openrouter.ai/api/v1
+      chat:
+        options:
+          model: ${OPENROUTER_MODEL:google/gemini-2.5-flash}
